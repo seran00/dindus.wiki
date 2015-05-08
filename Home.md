@@ -1,4 +1,3 @@
-
 Vehicle Track Performance Program
 Purpose: The purpose of this project is to give the student additional experience in using file I/O, functions, arrays and strings. Arrays will be used to store and process data.
 Due Date: 1:40 pm on the day of your final.
@@ -9,10 +8,18 @@ Four data files (CAR1.DAT, CAR2.DAT, DAR3.DAT and CAR4.DAT ) are available in Bl
 • The test driver (line 3).
 • Time, t, in seconds and distance, x, in feet (one pair of (t,x) values per line for all other lines)
 
-
-
-1.4     125.4
-1.6     156.6
+Test vehicle:  Car #1  
+Test date:     October 26, 2007  
+Driver:        D. Myers  
+0.0     0.0  
+0.2     5.5  
+0.4     15.9  
+0.6     30.9  
+0.8     49.7  
+1.0     71.8  
+1.2     97.1  
+1.4     125.4  
+1.6     156.6  
 1.8     190.4
 2.0     226.6
 2.2     265.3
@@ -59,5 +66,3 @@ average acceleeraton (2 points)
 maximum velocity (2 points)
 maximun acceleration (2 points)
 values for time, distance, velocity, acceleration for each ot the data points in the input data files (4 number per line) (4 points)
-8. Run your program against any two of the data files. Demonstrate the program to your   instructor prior to final submission. (4 points)
-9. Submit your program as a .txt file. Append the results of your two test runs. (2 points)
